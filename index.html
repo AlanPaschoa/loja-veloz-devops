@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Microsserviços - Loja Veloz</title>
+    <style>
+        body { background-color: #111; font-family:'Times New Roman', Times, serif; margin: 15px; }
+        .bloco { border: 2px solid #333; padding: 15px; margin-bottom: 20px; border-radius: 5px; }
+        .url { color: #ff6e6e; font-weight: bold}
+        .json { background-color: #1c1c1c; padding: 10px; color: #ffffff; margin-top: 20px;}
+        .status-gateway { color: #00ff73; font-weight: bold; }  
+    </style>
+</head>
+<body>
+
+    <div class="bloco">
+        <span class="url">http://localhost:3000/</span>
+        <div class="status-gateway">API Gateway funcionando</div>
+    </div>
+
+    <div class="bloco">
+        <span class="url">http://localhost:3001/pedidos</span>
+        <div class="json">[
+  { "id": 1, "produto": "Martelo", "status": "Processando Pedido" },
+  { "id": 2, "produto": "Chave de Fenda", "status": "Pedido Enviado" }
+]</div>
+    </div>
+
+    <div class="bloco">
+        <span class="url">http://localhost:3002/estoque</span>
+        <div class="json">[
+  { "id": 1, "produto": "Martelo", "quantidade": 60 },
+  { "id": 2, "produto": "Chave de Fenda", "quantidade": 12 }
+]</div>
+    </div>
+
+    <div class="bloco">
+        <span class="url">http://localhost:3003/pagamentos</span>
+        <div class="json">[
+  { "id_pedido": 1, "método": "Cartão de Crédito", "status": "Aprovado" },
+  { "id_pedido": 2, "método": "Cartão de Débito", "status": "Aprovado" }
+]</div>
+    </div>
+
+</body>
+</html>
