@@ -30,19 +30,40 @@ A aplicação é dividida em serviços de responsabilidade única, desenvolvidos
 
 ## Organização do Repositório
 
+# E-Commerce Loja Veloz: Engenharia de Microsserviços e Infraestrutura DevOps
+
+Este repositório reúne o planejamento arquitetural e os artefatos de implementação da malha de microsserviços da plataforma Loja Veloz. O ecossistema foi projetado sob a ótica cloud-native, priorizando alta disponibilidade, resiliência operacional, escalabilidade dinâmica e automação integral da infraestrutura.
+
+## Propósito do Projeto
+O desenvolvimento desta solução visa entregar uma arquitetura modular, escalável e aderente às práticas modernas de engenharia de software em nuvem. Para isso, o escopo contempla:
+- Microsserviços
+- Conteinerização
+- Orquestração de containers
+- Infraestrutura como Código (IaC)
+- Automação de pipelines de CI/CD
+
+## Arquitetura e Componentes do Sistema
+A aplicação é dividida em serviços de responsabilidade única, desenvolvidos na linguagem Go (Golang) buscando alta performance e consumo reduzido de memória. Os módulos do sistema são:
+- **API Gateway (Porta 3000):** Concentrador de requisições encarregado do roteamento inteligente e da segurança de borda.
+- **Serviço de Pedidos (Porta 3001):** O centro da aplicação, responsável pelo processamento e gestão do fluxo transacional de compras.
+- **Serviço de Estoque (Porta 3002):** Gerenciador de inventário responsável pela atualização e reserva de produtos em tempo real.
+- **Serviço de Pagamentos (Porta 3003):** Integrador encarregado da comunicação e validação de transações junto a gateways financeiros para operações de Pix e Cartão.
+
+## Organização do Repositório
+```
 ├── .github/
-│    └── workflows/
-├── k8s/
-├── local-dev/
-├── services/
-│    ├── api-gateway/
-│    ├── estoque-service/
-│    ├── pagamentos-service/
-│    └── pedidos-service/
-│
-├── terraform/
+│   └── workflows/          # Pipelines automatizadas de CI/CD (GitHub Actions)
+├── k8s/                    # Manifestos de Deployment, Service, ConfigMaps e Secrets
+├── local-dev/              # Arquivos de suporte ao ambiente local (Docker Compose)
+├── services/               # Código-fonte de cada microsserviço especialista
+│   ├── api-gateway/
+│   ├── estoque-service/
+│   ├── pagamentos-service/
+│   └── pedidos-service/
+├── terraform/              # Scripts de automação de infraestrutura como código
 ├── index.html
 └── README.md
+```
 
 ## Tecnologias e Práticas Operacionais
 
