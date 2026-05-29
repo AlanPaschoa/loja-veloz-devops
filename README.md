@@ -2,6 +2,10 @@
 
 Este repositório reúne o planejamento arquitetural e os artefatos de implementação da malha de microsserviços da plataforma Loja Veloz. O ecossistema foi projetado sob a ótica cloud-native, priorizando alta disponibilidade, resiliência operacional, escalabilidade dinâmica e automação integral da infraestrutura.
 
+# Vídeo Pitch
+
+## Link: https://youtu.be/ZBMiO6SF4Sc
+
 ## Propósito do Projeto
 O desenvolvimento desta solução visa entregar uma arquitetura modular, escalável e aderente às práticas modernas de engenharia de software em nuvem. Para isso, o escopo contempla:
 
